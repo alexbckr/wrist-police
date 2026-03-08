@@ -1,0 +1,171 @@
+:root {
+  color-scheme: light;
+  font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --bg: #ffffff;
+  --text: #000000;
+  --muted: #5f5f5f;
+  --border: #000000;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 360px;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body[data-enabled="false"] .toggle,
+body[data-enabled="false"] .field,
+body[data-enabled="false"] .checkbox,
+body[data-enabled="false"] .button {
+  opacity: 0.62;
+}
+
+.popup {
+  padding: 18px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 24px;
+  line-height: 1.05;
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px;
+  border: 2px solid var(--border);
+}
+
+.toggle-label {
+  display: block;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.toggle-detail {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.toggle-control {
+  position: relative;
+}
+
+.toggle-control input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.track {
+  display: flex;
+  align-items: center;
+  width: 58px;
+  height: 34px;
+  padding: 4px;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+}
+
+.thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #000000;
+  transition: transform 160ms ease, background 160ms ease;
+}
+
+input:checked + .track {
+  background: #000000;
+}
+
+input:checked + .track .thumb {
+  transform: translateX(24px);
+  background: #ffffff;
+}
+
+.status {
+  margin: 14px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.settings {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.field,
+.checkbox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 2px solid var(--border);
+}
+
+.field span,
+.checkbox span {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.field input[type="time"] {
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: #ffffff;
+  color: #000000;
+  font: inherit;
+  padding: 4px 8px;
+}
+
+.checkbox {
+  justify-content: flex-start;
+}
+
+.checkbox input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+}
+
+.actions {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.button {
+  border: 2px solid var(--border);
+  border-radius: 0;
+  background: #000000;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  padding: 12px 14px;
+  cursor: pointer;
+}
+
+.button-secondary {
+  background: #ffffff;
+  color: #000000;
+}

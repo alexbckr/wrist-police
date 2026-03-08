@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wrist Police</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <p class="eyebrow">🚨 WRIST POLICE</p>
+      <h1>What are you, the Wrist Police? Yes.</h1>
+
+      <label class="toggle" for="enabled">
+        <div>
+          <span class="toggle-label" id="toggle-label">Patrol active</span>
+          <p class="toggle-detail">🚔 You're now in wrist jail.</p>
+        </div>
+        <div class="toggle-control">
+          <input id="enabled" name="enabled" type="checkbox" />
+          <span class="track" aria-hidden="true">
+            <span class="thumb"></span>
+          </span>
+        </div>
+      </label>
+
+      <p class="status" id="status">Stretch now. That's an order.</p>
+
+      <form class="settings" id="settings-form">
+        <label class="field">
+          <span>Active from</span>
+          <input id="activeStart" name="activeStart" type="time" />
+        </label>
+
+        <label class="field">
+          <span>Active until</span>
+          <input id="activeEnd" name="activeEnd" type="time" />
+        </label>
+
+        <label class="field">
+          <span>Morning routine</span>
+          <input id="morningTime" name="morningTime" type="time" />
+        </label>
+
+        <label class="field">
+          <span>Night routine</span>
+          <input id="nightTime" name="nightTime" type="time" />
+        </label>
+
+        <label class="checkbox">
+          <input id="includeWeekends" name="includeWeekends" type="checkbox" />
+          <span>Patrol weekends too</span>
+        </label>
+      </form>
+
+      <div class="actions">
+        <button class="button" id="test-button" type="button">Test notification</button>
+        <button class="button button-secondary" id="guide-button" type="button">Open stretch manual</button>
+      </div>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
